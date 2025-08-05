@@ -1,0 +1,306 @@
+[
+    {
+        "key": "isContainerWidth",
+        "label": "使用容器宽度",
+        "value": false,
+        "description": "开启后图例使用容器宽度",
+        "prefix": "",
+        "suffix": "",
+        "linkage": [
+            {
+                "key": "panelWidth",
+                "label": "面板宽度",
+                "value": false,
+                "hidden": false,
+                "readonly": false
+            },
+            {
+                "key": "panelPosition",
+                "label": "面板位置",
+                "value": false,
+                "hidden": false,
+                "readonly": false
+            }
+        ],
+        "type": "linkage-switch",
+        "groups": [
+            {
+                "type": "number",
+                "key": "panelWidth",
+                "label": "面板宽度",
+                "description": "",
+                "value": 240,
+                "hidden": true,
+                "readonly": false,
+                "required": true,
+                "prefix": "",
+                "suffix": "px"
+            },
+            {
+                "key": "panelPosition",
+                "label": "面板位置",
+                "value": "center",
+                "placeholder": "",
+                "description": "",
+                "hidden": true,
+                "readonly": false,
+                "required": false,
+                "prefix": "",
+                "suffix": "",
+                "dataset": [
+                    {
+                        "value": "flex-start",
+                        "label": "靠左"
+                    },
+                    {
+                        "value": "center",
+                        "label": "居中"
+                    },
+                    {
+                        "value": "flex-end",
+                        "label": "靠右"
+                    }
+                ],
+                "type": "select"
+            }
+        ]
+    },
+    {
+        "type": "color",
+        "key": "panelBgColor",
+        "label": "面板颜色",
+        "description": "",
+        "value": "rgba(41, 44, 51, 0.6)",
+        "hidden": false,
+        "readonly": false,
+        "required": false,
+        "prefix": "",
+        "suffix": "",
+        "rgba": true
+    },
+    {
+        "type": "number",
+        "key": "borderRadius",
+        "label": "面板弧度",
+        "description": "",
+        "value": 0,
+        "hidden": false,
+        "readonly": false,
+        "required": false
+    },
+    {
+        "type": "switch",
+        "key": "isFilter",
+        "label": "面板磨砂",
+        "value": true,
+        "description": "",
+        "hidden": false,
+        "readonly": false,
+        "required": false,
+        "prefix": "",
+        "suffix": ""
+    },
+    {
+        "type": "color",
+        "key": "panelBorderColor",
+        "label": "面板边框颜色",
+        "description": "",
+        "value": "rgba(255, 255, 255, 0.5)",
+        "hidden": false,
+        "readonly": false,
+        "required": false,
+        "prefix": "",
+        "suffix": "",
+        "rgba": true
+    },
+    {
+        "type": "text",
+        "key": "title",
+        "label": "图例标题",
+        "placeholder": "",
+        "description": "为空不显示图例标题",
+        "value": "",
+        "hidden": false,
+        "readonly": false,
+        "required": false,
+        "prefix": "",
+        "suffix": ""
+    },
+    {
+        "key": "resultList",
+        "label": "图例数据配置",
+        "value": [],
+        "description": "",
+        "prefix": "",
+        "suffix": "",
+        "type": "multiple-container",
+        "groups": [
+            {
+                "key": "resultItem",
+                "label": "图例数据项",
+                "value": "",
+                "description": "",
+                "prefix": "",
+                "suffix": "",
+                "type": "container",
+                "groups": [
+                    {
+                        "key": "linkage",
+                        "label": "图例类型",
+                        "value": "",
+                        "placeholder": "",
+                        "description": "",
+                        "prefix": "",
+                        "suffix": "",
+                        "dataset": [
+                            {
+                                "value": "color",
+                                "label": "颜色"
+                            },
+                            {
+                                "value": "img",
+                                "label": "图片"
+                            },
+                            {
+                                "value": "other",
+                                "label": "自定义"
+                            }
+                        ],
+                        "linkage": [
+                            {
+                                "key": "imageType",
+                                "label": "图片",
+                                "value": "img",
+                                "hidden": false,
+                                "readonly": false
+                            },
+                            {
+                                "key": "imgWidth",
+                                "label": "图片",
+                                "value": "img",
+                                "hidden": false,
+                                "readonly": false
+                            },
+                            {
+                                "key": "imgHeight",
+                                "label": "图片",
+                                "value": "img",
+                                "hidden": false,
+                                "readonly": false
+                            },
+                            {
+                                "key": "colorType",
+                                "label": "颜色",
+                                "value": "color",
+                                "hidden": false,
+                                "readonly": false
+                            },
+                            {
+                                "key": "otherType",
+                                "label": "自定义",
+                                "value": "other",
+                                "hidden": false,
+                                "readonly": false
+                            }
+                        ],
+                        "type": "linkage-select",
+                        "groups": [
+                            {
+                                "key": "imageType",
+                                "label": "图片",
+                                "value": {
+                                    "file": "",
+                                    "name": "",
+                                    "path": ""
+                                },
+                                "description": "",
+                                "hidden": true,
+                                "readonly": false,
+                                "required": true,
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "image"
+                            },
+                            {
+                                "type": "number",
+                                "key": "imgWidth",
+                                "label": "图片宽度",
+                                "description": "",
+                                "value": 10,
+                                "hidden": true,
+                                "readonly": false,
+                                "required": true,
+                                "prefix": "",
+                                "suffix": "px"
+                            },
+                            {
+                                "type": "number",
+                                "key": "imgHeight",
+                                "label": "图片高度",
+                                "description": "",
+                                "value": 10,
+                                "hidden": true,
+                                "readonly": false,
+                                "required": true,
+                                "prefix": "",
+                                "suffix": "px"
+                            },
+                            {
+                                "key": "colorType",
+                                "label": "颜色",
+                                "value": "",
+                                "description": "",
+                                "hidden": true,
+                                "readonly": false,
+                                "required": true,
+                                "prefix": "",
+                                "suffix": "",
+                                "rgba": true,
+                                "type": "color"
+                            },
+                            {
+                                "key": "otherType",
+                                "label": "自定义内容",
+                                "placeholder": "请输入",
+                                "description": "",
+                                "value": "",
+                                "hidden": true,
+                                "readonly": false,
+                                "required": true,
+                                "prefix": "",
+                                "suffix": "",
+                                "type": "text"
+                            }
+                        ]
+                    },
+                    {
+                        "key": "name",
+                        "label": "图例名称",
+                        "placeholder": "",
+                        "description": "",
+                        "value": "",
+                        "hidden": false,
+                        "readonly": false,
+                        "required": true,
+                        "prefix": "",
+                        "suffix": "",
+                        "type": "text"
+                    },
+                    {
+                        "key": "showBorder",
+                        "label": "是否显示下边框",
+                        "placeholder": "",
+                        "description": "",
+                        "value": false,
+                        "hidden": false,
+                        "readonly": false,
+                        "required": false,
+                        "prefix": "",
+                        "suffix": "",
+                        "type": "switch"
+                    }
+                ]
+            }
+        ]
+    }
+]

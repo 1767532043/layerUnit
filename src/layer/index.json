@@ -1,0 +1,307 @@
+[
+    {
+        "key": "isContainerWidth",
+        "label": "使用容器宽度",
+        "value": false,
+        "description": "开启后图例使用容器宽度",
+        "prefix": "",
+        "suffix": "",
+        "linkage": [
+            {
+                "key": "panelWidth",
+                "label": "面板宽度",
+                "value": false,
+                "hidden": false,
+                "readonly": false
+            },
+            {
+                "key": "panelPosition",
+                "label": "面板位置",
+                "value": false,
+                "hidden": false,
+                "readonly": false
+            }
+        ],
+        "type": "linkage-switch",
+        "groups": [
+            {
+                "type": "number",
+                "key": "panelWidth",
+                "label": "面板宽度",
+                "description": "",
+                "value": 240,
+                "hidden": true,
+                "readonly": false,
+                "required": true,
+                "prefix": "",
+                "suffix": "px"
+            },
+            {
+                "key": "panelPosition",
+                "label": "面板位置",
+                "value": "center",
+                "placeholder": "",
+                "description": "",
+                "hidden": true,
+                "readonly": false,
+                "required": false,
+                "prefix": "",
+                "suffix": "",
+                "dataset": [
+                    {
+                        "value": "flex-start",
+                        "label": "靠左"
+                    },
+                    {
+                        "value": "center",
+                        "label": "居中"
+                    },
+                    {
+                        "value": "flex-end",
+                        "label": "靠右"
+                    }
+                ],
+                "type": "select"
+            }
+        ]
+    },
+    {
+        "type": "number",
+        "key": "legendHeight",
+        "label": "渐变条高度",
+        "description": "",
+        "value": 200,
+        "hidden": false,
+        "readonly": false,
+        "required": false,
+        "prefix": "",
+        "suffix": "px"
+    },
+    {
+        "type": "color",
+        "key": "panelBgColor",
+        "label": "面板颜色",
+        "description": "",
+        "value": "rgba(41, 44, 51, 0.6)",
+        "hidden": false,
+        "readonly": false,
+        "required": false,
+        "prefix": "",
+        "suffix": "",
+        "rgba": true
+    },
+    {
+        "type": "switch",
+        "key": "isFilter",
+        "label": "面板磨砂",
+        "value": true,
+        "description": "",
+        "hidden": false,
+        "readonly": false,
+        "required": false,
+        "prefix": "",
+        "suffix": ""
+    },
+    {
+        "type": "color",
+        "key": "panelBorderColor",
+        "label": "面板边框颜色",
+        "description": "",
+        "value": "rgba(255, 255, 255, 0.5)",
+        "hidden": false,
+        "readonly": false,
+        "required": false,
+        "prefix": "",
+        "suffix": "",
+        "rgba": true
+    },
+    {
+        "type": "number",
+        "key": "borderRadius",
+        "label": "面板弧度",
+        "description": "",
+        "value": 0,
+        "hidden": false,
+        "readonly": false,
+        "required": false
+    },
+    {
+        "type": "text",
+        "key": "title",
+        "label": "图例标题",
+        "placeholder": "",
+        "description": "为空不显示图例标题",
+        "value": "",
+        "hidden": false,
+        "readonly": false,
+        "required": false,
+        "prefix": "",
+        "suffix": ""
+    },
+    {
+        "key": "colors",
+        "label": "图例颜色",
+        "value": [],
+        "description": "请选择渐变颜色，颜色从底部向上渐变",
+        "hidden": false,
+        "readonly": false,
+        "required": true,
+        "prefix": "",
+        "suffix": "",
+        "rgba": true,
+        "type": "multiple-color"
+    },
+    {
+        "type": "multiple-text",
+        "key": "scaleSteps",
+        "label": "刻度名称",
+        "placeholder": "",
+        "description": "名称从底部向上渲染，为空不显示图例刻度名称",
+        "value": [],
+        "hidden": false,
+        "readonly": false,
+        "required": false,
+        "prefix": "",
+        "suffix": ""
+    },
+    {
+        "type": "text",
+        "key": "unit",
+        "label": "刻度单位",
+        "placeholder": "",
+        "description": "为空不显示刻度单位",
+        "value": "",
+        "hidden": false,
+        "readonly": false,
+        "required": false,
+        "prefix": "",
+        "suffix": ""
+    },
+    {
+        "type": "number",
+        "key": "minValue",
+        "label": "渐变条最小取值",
+        "description": "",
+        "value": 1,
+        "hidden": false,
+        "readonly": false,
+        "required": false
+    },
+    {
+        "type": "number",
+        "key": "maxValue",
+        "label": "渐变条最大取值",
+        "description": "",
+        "value": 10,
+        "hidden": false,
+        "readonly": false,
+        "required": false
+    },
+    {
+        "key": "isToDrag",
+        "label": "滑块是否拖拽",
+        "value": false,
+        "description": "开启后图例滑块可拖动",
+        "prefix": "",
+        "suffix": "",
+        "linkage": [
+            {
+                "key": "sliderDirection",
+                "label": "滑块拖拽方向",
+                "value": true,
+                "hidden": false,
+                "readonly": false
+            },
+            {
+                "key": "indicatorPosition",
+                "label": "下滑块初始位置",
+                "value": true,
+                "hidden": false,
+                "readonly": false
+            },
+            {
+                "key": "indicatorPositionTop",
+                "label": "上滑块初始位置",
+                "value": true,
+                "hidden": false,
+                "readonly": false
+            }
+        ],
+        "type": "linkage-switch",
+        "groups": [
+            {
+                "key": "sliderDirection",
+                "label": "滑块拖拽方向",
+                "value": "bottomToTop",
+                "placeholder": "",
+                "description": "",
+                "hidden": true,
+                "readonly": false,
+                "required": false,
+                "prefix": "",
+                "suffix": "",
+                "dataset": [
+                    {
+                        "value": "bottomToTop",
+                        "label": "从下往上"
+                    },
+                    {
+                        "value": "topToBottom",
+                        "label": "从上往下"
+                    },
+                    {
+                        "value": "both",
+                        "label": "上下同拉"
+                    }
+                ],
+                "type": "select"
+            },
+            {
+                "type": "number",
+                "key": "indicatorPosition",
+                "label": "下滑块初始位置",
+                "description": "请输入最小值和最大值之间的数值",
+                "value": 0,
+                "hidden": true,
+                "readonly": false,
+                "required": true,
+                "prefix": ""
+            },
+            {
+                "type": "number",
+                "key": "indicatorPositionTop",
+                "label": "上滑块初始位置",
+                "description": "请输入最小值和最大值之间的数值，且大于下滑块初始位置",
+                "value": 0,
+                "hidden": true,
+                "readonly": false,
+                "required": true,
+                "prefix": ""
+            }
+        ]
+    },
+    {
+        "key": "pluginName",
+        "type": "text",
+        "label": "影响插件名称",
+        "description": "",
+        "placeholder": "",
+        "required": false,
+        "value": "",
+        "style": {},
+        "customProps": {},
+        "content": "当滑块变化时所影响的当前层级的插件名称"
+    },
+    {
+        "key": "pluginInterface",
+        "type": "text",
+        "label": "影响插件接口",
+        "description": "",
+        "placeholder": "",
+        "required": false,
+        "value": "triggerValueChange",
+        "style": {},
+        "customProps": {},
+        "content": "当滑块变化时所触发的插件方法"
+    }
+]
